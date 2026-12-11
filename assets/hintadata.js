@@ -19,15 +19,18 @@ window.PystyHinnat = {
   // Arkisto ja klippitili alkavat 1:stä 29.10.2026 (Hanneksen päätökset): Arkisto 1 klippi = 49 € (tasaisesti 10 klipin
   // 249 €:oon) ja klippitilin hoito 1 julkaisu = 49/59/69 €/kk (tasaisesti 8 julkaisun 99/119/139 €:oon).
   // Hyväksytyt portaat ovat ennallaan. Välimäärien hinta on tasaisesti portaiden välistä euroon pyöristettynä,
-  // ja viimeisen portaan jälkeen 25 € jokaisesta lisäklipistä (Klippaamo yli 24, kertaerä yli 8).
+  // ja viimeisen portaan jälkeen 25 € jokaisesta lisäklipistä (kertaerä yli 8).
+  // UUSI KLIPPAAMON HINTA 11.12.2026 (Hanneksen päätös): perushinta 20 klippiä = 250 €/kk (12,50 €/klippi), kuten Aleksilla.
+  // Portaat 1 = 29, 4 = 69, 8 = 119, 12 = 169, 16 = 210, 20 = 250 €; välimäärät tasaisesti euroon pyöristettynä
+  // (esim. 9 klippiä 132 €) ja yli 20 klipin 10 € jokaisesta lisäklipistä (64 klippiä 690 €). Vanhat hinnat: git-historia.
   klippaamo: {
-    1: 39, 2: 69, 3: 99, 4: 129, 5: 159, 6: 189, 7: 219, 8: 249, 9: 274, 10: 299,
-    11: 324, 12: 349, 13: 369, 14: 389, 15: 409, 16: 429, 17: 447, 18: 464, 19: 482, 20: 499,
-    21: 524, 22: 549, 23: 574, 24: 599, 25: 624, 26: 649, 27: 674, 28: 699, 29: 724, 30: 749,
-    31: 774, 32: 799, 33: 824, 34: 849, 35: 874, 36: 899, 37: 924, 38: 949, 39: 974, 40: 999,
-    41: 1024, 42: 1049, 43: 1074, 44: 1099, 45: 1124, 46: 1149, 47: 1174, 48: 1199, 49: 1224, 50: 1249,
-    51: 1274, 52: 1299, 53: 1324, 54: 1349, 55: 1374, 56: 1399, 57: 1424, 58: 1449, 59: 1474, 60: 1499,
-    61: 1524, 62: 1549, 63: 1574, 64: 1599
+    1: 29, 2: 42, 3: 56, 4: 69, 5: 82, 6: 94, 7: 107, 8: 119, 9: 132, 10: 144,
+    11: 157, 12: 169, 13: 179, 14: 190, 15: 200, 16: 210, 17: 220, 18: 230, 19: 240, 20: 250,
+    21: 260, 22: 270, 23: 280, 24: 290, 25: 300, 26: 310, 27: 320, 28: 330, 29: 340, 30: 350,
+    31: 360, 32: 370, 33: 380, 34: 390, 35: 400, 36: 410, 37: 420, 38: 430, 39: 440, 40: 450,
+    41: 460, 42: 470, 43: 480, 44: 490, 45: 500, 46: 510, 47: 520, 48: 530, 49: 540, 50: 550,
+    51: 560, 52: 570, 53: 580, 54: 590, 55: 600, 56: 610, 57: 620, 58: 630, 59: 640, 60: 650,
+    61: 660, 62: 670, 63: 680, 64: 690
   },
   kertaera: {
     1: 49, 2: 82, 3: 116, 4: 149, 5: 174, 6: 199, 7: 234, 8: 269, 9: 294, 10: 319,
@@ -65,10 +68,10 @@ window.PystyHinnat = {
 
   // Kiinteät hinnat. HTML:ssä hinta on merkitty data-hinta="nimi".
   kiinteat: {
-    kaikkiValmiina: 649,             // Klippitili Kaikki valmiina, €/kk
+    kaikkiValmiina: 449,             // Klippitili Kaikki valmiina, €/kk (649 → 449 11.12.2026: 20 klippiä 250 € + 3 alustan hoito 199 €)
     kaikkiValmiinaKayttoonotto: 149, // sen käyttöönotto
     pystyPuhe: 290,
-    lisaklippi: 25,
+    lisaklippi: 10,                  // 25 → 10 11.12.2026 (sama kuin Klippaamon klippi yli 20)
     livestriimi: 269,
     traileri: 25,
     kommenttivastaus: 20,
