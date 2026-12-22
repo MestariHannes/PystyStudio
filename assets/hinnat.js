@@ -472,7 +472,7 @@
     return {
       palautettu: palautettu,
       alusta: function () {
-        // Piirretään apusäätimet ja siirretään paketti niiden mukaan (oletus 4 × 3 = 12).
+        // Piirretään apusäätimet ja siirretään paketti niiden mukaan (oletus 4 × 5 = 20).
         piirraV(false);
         piirraP(false);
         apuMuuttui(false);
